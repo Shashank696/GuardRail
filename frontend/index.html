@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardRail - Comment Moderation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GuardRail</h1>
+        <p>AI-Powered Comment Moderation System</p>
+    </header>
+
+    <main>
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Published</h3>
+                <p id="published-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Held</h3>
+                <p id="held-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Blocked</h3>
+                <p id="blocked-count">0</p>
+            </div>
+        </section>
+
+        <section class="comment-form">
+            <h2>Create a Thread</h2>
+            <input id="thread-title" placeholder="Thread title">
+            <input id="thread-author" placeholder="Your name">
+            <button id="create-thread">Create Thread</button>
+        </section>
+
+        <section class="comment-form">
+            <h2>Post a Comment</h2>
+            <input id="comment-thread-id" placeholder="Thread ID">
+            <input id="comment-author" placeholder="Your name">
+            <textarea id="comment-text" placeholder="Write your comment"></textarea>
+            <button id="post-comment">Submit Comment</button>
+        </section>
+
+        <section>
+            <h2>Moderation Queue</h2>
+            <div id="moderation-queue"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
